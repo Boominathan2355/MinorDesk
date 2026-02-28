@@ -31,10 +31,13 @@ async fn main() -> Result<()> {
         }
     };
 
-    tokio::spawn(async move {
-        if let Err(e) = listener.start().await {
-            eprintln!("[Daemon] Listener error: {}", e);
-        }
+    std::thread::spawn(move || {
+        let rt = tokio::runtime::Runtime::new().unwrap();
+        rt.block_on(async {
+            if let Err(e) = listener.start().await {
+                eprintln!("[Daemon] Listener error: {}", e);
+            }
+        });
     });
 
     println!("[Daemon] Starting IPC server...");
