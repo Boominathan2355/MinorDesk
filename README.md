@@ -1,1 +1,1 @@
-# MinorDesk
+# Linux Clipboard Manager

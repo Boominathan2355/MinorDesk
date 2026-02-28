@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Exec=/home/bn/projects/Linux_Clipboard_Manager/target/debug/clipboardd
+Hidden=false
+NoDisplay=false
+X-GNOME-Autostart-enabled=true
+Name=Clip Daemon
+Comment=Background clipboard listener

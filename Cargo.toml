@@ -1,0 +1,9 @@
+[workspace]
+
+members = [
+    "clipboardd",
+    "clip-ui",
+    "shared",
+]
+
+resolver = "2"

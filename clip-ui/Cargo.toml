@@ -1,0 +1,18 @@
+[package]
+name = "clip-ui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+shared = { path = "../shared" }
+gtk = { package = "gtk4", version = "0.9" }
+glib = "0.20"
+libadwaita = { package = "libadwaita", version = "0.7", features = ["v1_2"] }
+pango = "0.20"
+chrono = { version = "0.4", features = ["serde"] }
+tokio = { version = "1.0", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+global-hotkey = "0.6"
+anyhow = "1.0"
+directories = "5.0"
